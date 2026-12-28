@@ -31,13 +31,13 @@ metadata/_custom_type_script = "uid://br6wsqfyc7ush"
 [node name="SkipSceneLabel" type="Label" parent="." unique_id=776834799]
 visible = false
 layout_mode = 0
-offset_left = 1576.0
-offset_top = 1018.0
-offset_right = 1912.0
-offset_bottom = 1080.0
+offset_left = 1384.0
+offset_top = 1014.0
+offset_right = 1905.0
+offset_bottom = 1076.0
 theme_override_fonts/font = ExtResource("4_n1ste")
 theme_override_font_sizes/font_size = 46
-text = "Pular Cutscene"
+text = "Pressione ESC para Pular"
 horizontal_alignment = 1
 vertical_alignment = 1
 
